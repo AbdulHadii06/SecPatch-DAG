@@ -103,7 +103,7 @@ optimal.
 The CP-SAT model solves the precedence-constrained selection problem using
 integer durations, benefits, prerequisite relationships, mandatory-action
 constraints, and the maintenance-window limit. `OPTIMAL` is the only solver
-status that sets `optimality_proven` to `true`; `FEASIBLE`, `INFEASIBLE`, and
+status that sets `optimality proven` to `true`; `FEASIBLE`, `INFEASIBLE`, and
 unknown states are represented honestly.
 
 ## Architecture
